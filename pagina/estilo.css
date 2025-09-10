@@ -1,0 +1,282 @@
+body {
+  font-family: 'Roboto', 'Noto Sans', Arial, sans-serif;
+  margin: 0;
+  background: #e6f4ea;
+  color: #23402a;
+}
+
+header, footer {
+  background: #388e3c;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 1.7em;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #fbc02d;
+}
+
+#hero {
+  background: url('https://images.unsplash.com/photo-1543466835-00a7907e9de1?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDIxfHx8ZW58MHx8fHx8') center/cover no-repeat;
+  color: #fff;
+  padding: 100px 20px;
+}
+
+.hero-overlay {
+  background: rgba(67,160,71,0.85);
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 20px;
+}
+
+.hero-text h1 {
+  font-size: 2.4em;
+  margin-bottom: 20px;
+}
+
+.hero-text button {
+  background: #fbc02d;
+  color: #fff;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 25px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.hero-text button:hover {
+  background: #388e3c;
+  transform: scale(1.05);
+}
+
+section {
+  padding: 60px 0;
+}
+
+.servicios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.carta {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 24px;
+  flex: 1 1 250px;
+  max-width: 320px;
+  text-align: center;
+  border-top: 5px solid #fbc02d;
+  color: #fff;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.carta:hover {
+  transform: scale(1.03);
+}
+
+.carta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 0;
+  border-radius: 16px;
+  transition: background 0.3s;
+}
+
+.carta:hover::before {
+  background: rgba(0,0,0,0.25);
+}
+
+.carta h3, .carta p, .carta button {
+  position: relative;
+  z-index: 1;
+}
+
+.carta button {
+  background: #fbc02d;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 20px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.carta button:hover {
+  background: #388e3c;
+}
+
+#btn-reservar {
+  background: #388e3c;
+  color: #fff;
+  padding: 12px 32px;
+  border-radius: 25px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: background 0.3s, transform 0.2s;
+  animation: entradaBoton 0.6s ease-out;
+  display: inline-block;
+}
+
+#btn-reservar:hover {
+  background: #fbc02d;
+  color: #23402a;
+  transform: scale(1.05);
+}
+
+.formulario-detalle summary {
+  list-style: none;
+}
+
+.formulario-cita {
+  background: #fff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  animation: fadeIn 0.5s ease;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formulario-cita h3 {
+  margin-top: 0;
+  color: #388e3c;
+  text-align: center;
+}
+
+.formulario-cita form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.formulario-cita label {
+  font-weight: 600;
+  color: #388e3c;
+}
+
+.formulario-cita input {
+  padding: 12px;
+  border: 2px solid #c8e6c9;
+  border-radius: 8px;
+  font-size: 1em;
+  background: #f9fdf9;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.formulario-cita input:focus {
+  border-color: #388e3c;
+  box-shadow: 0 0 0 3px rgba(56,142,60,0.2);
+  outline: none;
+}
+
+.formulario-cita button {
+  background: linear-gradient(to right, #fbc02d, #fdd835);
+  color: #23402a;
+  font-weight: bold;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.formulario-cita button:hover {
+  background: #388e3c;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+footer {
+  background: #2e7d32;
+  padding: 18px 0;
+  font-size: 1em;
+}
+
+@media (max-width: 800px) {
+  .hero-text h1 {
+    font-size: 1.8em;
+  }
+
+  .hero-text button {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .servicios {
+    flex-direction: column;
+  }
+
+  .logo {
+    font-size: 1.5em;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes entradaBoton {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
